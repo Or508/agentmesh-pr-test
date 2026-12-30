@@ -1,5 +1,9 @@
-function total(items) {
-  return items.reduce((sum, item) => sum + item.price, 0);
+function total(items, coupon) {
+  const sum = items.reduce((acc, item) => acc + item.price, 0);
+  if (coupon && coupon.amount) {
+    return sum - coupon.amount;
+  }
+  return sum;
 }
 
 module.exports = { total };
