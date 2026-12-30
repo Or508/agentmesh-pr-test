@@ -1,0 +1,5 @@
+{
+  "name": "agentmesh-pr-test",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
